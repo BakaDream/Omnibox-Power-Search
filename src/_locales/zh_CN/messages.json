@@ -1,0 +1,106 @@
+{
+  "extName": {
+    "message": "地址栏强力搜索",
+    "description": "插件的名称。"
+  },
+  "extDescription": {
+    "message": "使用 @关键词 在地址栏中创建自定义搜索快捷方式，类似于 Chrome 的 @gemini 或 Edge 的 @copilot。",
+    "description": "插件的描述。"
+  },
+  "optionsTitle": {
+    "message": "地址栏强力搜索设置",
+    "description": "设置页面的标题。"
+  },
+  "addNewSearchTitle": {
+    "message": "添加新的搜索",
+    "description": "“添加新的搜索”部分的标题。"
+  },
+  "keywordLabel": {
+    "message": "关键词 (例如: baidu):",
+    "description": "关键词输入框的标签。"
+  },
+  "nameLabel": {
+    "message": "名称 (例如: 百度搜索):",
+    "description": "名称输入框的标签。"
+  },
+  "urlLabel": {
+    "message": "搜索URL (使用 %s 作为查询占位符, 例如: https://www.baidu.com/s?wd=%s):",
+    "description": "URL输入框的标签。"
+  },
+  "addButton": {
+    "message": "添加搜索",
+    "description": "“添加搜索”按钮的文本。"
+  },
+  "configuredSearchesTitle": {
+    "message": "已配置搜索",
+    "description": "已配置搜索列表的标题。"
+  },
+  "deleteButton": {
+    "message": "删除",
+    "description": "“删除”按钮的文本。"
+  },
+  "editButton": {
+    "message": "编辑",
+    "description": "“编辑”按钮的文本。"
+  },
+  "editSearchTitle": {
+    "message": "编辑搜索",
+    "description": "编辑弹窗的标题。"
+  },
+  "saveChangesButton": {
+    "message": "保存更改",
+    "description": "编辑弹窗中“保存更改”按钮的文本。"
+  },
+  "searchAddedMsg": {
+    "message": "搜索已添加！",
+    "description": "成功添加新搜索时的消息。"
+  },
+  "searchSavedMsg": {
+    "message": "更改已保存！",
+    "description": "成功编辑搜索时的消息。"
+  },
+  "searchDeletedMsg": {
+    "message": "搜索已删除！",
+    "description": "成功删除搜索时的消息。"
+  },
+  "allFieldsRequiredMsg": {
+    "message": "所有字段都是必填项！",
+    "description": "表单字段为空时的错误消息。"
+  },
+  "urlPlaceholderMissingMsg": {
+    "message": "搜索URL必须包含占位符 %s",
+    "description": "搜索URL缺少“%s”时的错误消息。"
+  },
+  "keywordExistsMsg": {
+    "message": "关键词 '@$keyword$' 已经存在！",
+    "description": "关键词已存在时的错误消息。",
+    "placeholders": {
+      "keyword": {
+        "content": "$1",
+        "example": "baidu"
+      }
+    }
+  },
+  "defaultSearchBaidu": { "message": "百度搜索" },
+  "defaultSearchGoogle": { "message": "Google 搜索" },
+  "defaultSearchGithub": { "message": "GitHub 搜索" },
+  "defaultSearchNpm": { "message": "NPM 包搜索" },
+  "defaultSearchJuejin": { "message": "掘金搜索" },
+  "defaultSearchZhihu": { "message": "知乎搜索" },
+  "defaultSearchBilibili": { "message": "BiliBili 搜索" },
+  "defaultSearchLinuxdo": { "message": "Linux.do" },
+  "defaultSearchDoubao": { "message": "豆包" },
+  "defaultSearchBing": { "message": "必应搜索" },
+  "defaultSearchCopilot": { "message": "问问Copilot" },
+  "omniboxSuggestionDescription": {
+    "message": "在 $name$ 中搜索",
+    "placeholders": { "name": { "content": "$1" } }
+  },
+  "omniboxDefaultSuggestion": {
+    "message": "没有找到关键词 <match>$keyword$</match>。将在 Google 中搜索。",
+    "placeholders": { "keyword": { "content": "$1" } }
+  },
+  "omniboxDefaultHint": {
+    "message": "输入 @&lt;关键词&gt; &lt;搜索内容&gt; 或直接搜索"
+  }
+}

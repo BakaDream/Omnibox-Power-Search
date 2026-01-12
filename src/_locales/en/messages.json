@@ -1,0 +1,106 @@
+{
+  "extName": {
+    "message": "Omnibox Power Search",
+    "description": "The name of the extension."
+  },
+  "extDescription": {
+    "message": "Create custom search shortcuts in the address bar using @keyword, similar to Chrome's @gemini or Edge's @copilot.",
+    "description": "The description of the extension."
+  },
+  "optionsTitle": {
+    "message": "Omnibox Power Search Settings",
+    "description": "Title for the options page."
+  },
+  "addNewSearchTitle": {
+    "message": "Add New Search",
+    "description": "Title for the 'Add New Search' section."
+  },
+  "keywordLabel": {
+    "message": "Keyword (e.g., bing):",
+    "description": "Label for the keyword input field."
+  },
+  "nameLabel": {
+    "message": "Name (e.g., Bing Search):",
+    "description": "Label for the name input field."
+  },
+  "urlLabel": {
+    "message": "Search URL (use %s as query placeholder, e.g., https://www.bing.com/search?q=%s):",
+    "description": "Label for the URL input field."
+  },
+  "addButton": {
+    "message": "Add Search",
+    "description": "Text for the 'Add Search' button."
+  },
+  "configuredSearchesTitle": {
+    "message": "Configured Searches",
+    "description": "Title for the list of configured searches."
+  },
+  "deleteButton": {
+    "message": "Delete",
+    "description": "Text for the 'Delete' button."
+  },
+  "editButton": {
+    "message": "Edit",
+    "description": "Text for the 'Edit' button."
+  },
+  "editSearchTitle": {
+    "message": "Edit Search",
+    "description": "Title for the edit modal."
+  },
+  "saveChangesButton": {
+    "message": "Save Changes",
+    "description": "Text for the 'Save Changes' button in the edit modal."
+  },
+  "searchAddedMsg": {
+    "message": "Search added!",
+    "description": "Success message when a new search is added."
+  },
+  "searchSavedMsg": {
+    "message": "Changes saved!",
+    "description": "Success message when a search is successfully edited."
+  },
+  "searchDeletedMsg": {
+    "message": "Search deleted!",
+    "description": "Success message when a search is deleted."
+  },
+  "allFieldsRequiredMsg": {
+    "message": "All fields are required!",
+    "description": "Error message when a form field is empty."
+  },
+  "urlPlaceholderMissingMsg": {
+    "message": "Search URL must contain the placeholder %s",
+    "description": "Error message when the search URL is missing '%s'."
+  },
+  "keywordExistsMsg": {
+    "message": "Keyword '@$keyword$' already exists!",
+    "description": "Error message when a keyword already exists.",
+    "placeholders": {
+      "keyword": {
+        "content": "$1",
+        "example": "baidu"
+      }
+    }
+  },
+  "defaultSearchBaidu": { "message": "Baidu Search" },
+  "defaultSearchGoogle": { "message": "Google Search" },
+  "defaultSearchGithub": { "message": "GitHub Search" },
+  "defaultSearchNpm": { "message": "NPM Package Search" },
+  "defaultSearchJuejin": { "message": "Juejin Search" },
+  "defaultSearchZhihu": { "message": "Zhihu Search" },
+  "defaultSearchBilibili": { "message": "BiliBili Search" },
+  "defaultSearchLinuxdo": { "message": "Linux.do" },
+  "defaultSearchDoubao": { "message": "Doubao" },
+  "defaultSearchBing": { "message": "Bing Search" },
+  "defaultSearchCopilot": { "message": "Ask Copilot" },
+  "omniboxSuggestionDescription": {
+    "message": "Search $name$",
+    "placeholders": { "name": { "content": "$1" } }
+  },
+  "omniboxDefaultSuggestion": {
+    "message": "No custom search for <match>$keyword$</match>. Searching on Google.",
+    "placeholders": { "keyword": { "content": "$1" } }
+  },
+  "omniboxDefaultHint": {
+    "message": "Type @&lt;keyword&gt; &lt;query&gt; or search directly"
+  }
+}
